@@ -11,6 +11,10 @@
 
 Wang Z., Liu T., Hong S., Wang W., Wang F. "Interpersonal climate and moral conduct in competitive sport: A dual-route model with serial mediation." *PLOS One* 2025; 20(12): e0339778, published 31 December 2025. [doi:10.1371/journal.pone.0339778](https://doi.org/10.1371/journal.pone.0339778) · [Europe PMC](https://europepmc.org/article/PMC/PMC12755771).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 **S1 File** (`pone.0339778.s001.csv`, copied here as `s1_file.csv`): "Raw dataset used for all statistical analyses. This file contains participant-level data including demographic variables (gender, age, years of training), coach leadership style scores (democratic, autocratic), psychological mediators (task orientation, ego orientation, moral disengagement), and outcome variables (prosocial and antisocial behaviors). All variables are anonymized and scaled." The Data Availability statement says "All relevant data are within the manuscript and its Supporting information files."
@@ -175,7 +179,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "The author(s) received no specific funding for this work."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
